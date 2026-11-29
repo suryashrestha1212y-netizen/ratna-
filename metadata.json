@@ -1,0 +1,6 @@
+{
+  "name": "LED LCD Repair Ratna Electronics",
+  "description": "Professional LED, LCD, and Smart TV repair services in Kathmandu, Nepal by Ratna Electronics. Careful diagnosis and reliable television repair assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
